@@ -114,6 +114,12 @@ import { StudentService } from '../student.service';
       cursor: not-allowed;
     }
 
+    .error {
+      color: #dc3545;
+      font-size: 13px;
+      margin-top: 5px;
+    }
+
     .success {
       color: green;
       font-weight: bold;

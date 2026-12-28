@@ -91,11 +91,6 @@ import { StudentService } from '../student.service';
     </div>
   `,
   styles: [`
-    .error {
-  color: red;
-  font-size: 13px;
-  margin-top: 5px;
-}
     .list-container {
       padding: 30px;
     }
